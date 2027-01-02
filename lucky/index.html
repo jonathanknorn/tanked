@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noimageindex, nosnippet">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#052240">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; manifest-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tanked">
+<link rel="apple-touch-icon" sizes="180x180" href="art/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="art/icon-32.png">
+<link rel="manifest" href="app.webmanifest">
+<title>Tanked · Tropical Edition</title>
+<meta name="description" content="Tanked är ett svenskt sällskapsspel för 1–12 spelare på samma skärm. Hela projektet är kodat av AI.">
+<link rel="stylesheet" href="game/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="water" width="1600" height="900" aria-hidden="true"></canvas>
+  <canvas id="game" width="1600" height="900" aria-label="Akvarium"></canvas>
+  <button id="release" hidden><span>Släpp fisken</span><small>Mellanslag</small></button>
+  <div id="tools">
+    <button id="pause" class="glass" hidden aria-label="Pausa"></button>
+    <button id="fullscreen" class="glass" aria-label="Fullskärm"></button>
+  </div>
+</div>
+<main id="menu">
+  <section id="brand"><h1>Tanked · Tropical Edition</h1>
+    <button class="glass help" id="help">Så spelar ni</button>
+  </section>
+  <section id="panel" class="panel">
+    <img id="emblem" alt="" hidden><header id="heading" hidden></header>
+    <nav id="tabs"></nav>
+    <div id="content"></div>
+    <div id="blocking" role="alert" hidden></div>
+    <button id="primary" class="gold"></button>
+    <button id="backHome" hidden>Till lobbyn</button>
+    <button id="lastRound" hidden>Senaste resultat</button>
+  </section>
+</main>
+<dialog id="modal" class="panel" aria-labelledby="modalTitle"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="game/assets.js"></script>
+<script src="game/rules.js"></script>
+<script src="game/art.js"></script>
+<script src="game/fish.js"></script>
+<script src="game/ui.js"></script>
+</body></html>
